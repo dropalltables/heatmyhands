@@ -37,12 +37,12 @@ Controller.prototype = {
 
     document.documentElement.classList.add('started');
 
-    this.playAudio('/statics/audio/switch.mp3');
-    this.playAudio('/statics/audio/startup.mp3');
+    this.playAudio('../audio/switch.mp3');
+    this.playAudio('../audio/startup.mp3');
 
     var self = this;
-    this._to1 = setTimeout(function(){self.playAudio('/statics/audio/shatter.mp3')},92500);
-    this._to2 = setTimeout(function(){self.playAudio('/statics/audio/shatter.mp3')},152500);
+    this._to1 = setTimeout(function(){self.playAudio('../audio/shatter.mp3')},92500);
+    this._to2 = setTimeout(function(){self.playAudio('../audio/shatter.mp3')},152500);
   },
 
   stop: function(){
@@ -55,8 +55,8 @@ Controller.prototype = {
 
     document.documentElement.classList.remove('started');
 
-    this.playAudio('/statics/audio/switch.mp3');
-    this.stopAudio('/statics/audio/startup.mp3');
+    this.playAudio('../audio/switch.mp3');
+    this.stopAudio('../audio/startup.mp3');
 
     clearTimeout(this._to1);
     clearTimeout(this._to2);
